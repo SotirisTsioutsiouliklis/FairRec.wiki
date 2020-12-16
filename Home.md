@@ -1,1 +1,7 @@
-Welcome to the FairRec wiki!
+# Contents
+
+## Scripts
+
+### Recommenders
+
+### Experiments
