@@ -1,0 +1,1 @@
+`getSourceNodes.py`: Selects randomly 10% of the nodes in the network and writes them in the **randomSourceNodes.txt**.
