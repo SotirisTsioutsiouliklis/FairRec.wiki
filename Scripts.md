@@ -1,6 +1,4 @@
-# Pipeline for experiments
-
-This provides information about the scripts and how to use them.
+This page provides information about the scripts and how to use them.
 
 * **`getSourceNodes.py`**: Selects a proportion of the nodes in the network with the specified policy and writes them in a file.
 
