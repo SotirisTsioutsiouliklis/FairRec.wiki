@@ -9,8 +9,11 @@ This page provides information about the scripts and how to use them.
 
     * **Random**:
 
-       General use: `python3 getSourceNodes.py -p random -a <percentage_of_nodes> -of <output_file>`.<br/> e.g. `python3 getSourceNodes.py -p random -a 10 -of random_source_nodes.csv`<br\>
-       Default <output_file> = f"random_source_nodes_{percentage}.csv"
+       General use: `python3 getSourceNodes.py -p random -a <percentage_of_nodes> -of <output_file>`.
+
+       Example: `python3 getSourceNodes.py -p random -a 10 -of random_source_nodes.csv`
+
+       Default <output_file> = `f"random_source_nodes_{percentage}.csv"`
 
      
 
