@@ -15,6 +15,4 @@ This page provides information about the scripts and how to use them.
 
        Default <output_file> = `f"random_source_nodes_{percentage}.csv"`
 
-     
-
-
+* **`getCandidateEdges.py`**:
